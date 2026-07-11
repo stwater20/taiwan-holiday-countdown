@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026–2027 台灣連假倒數 🏝️ 請假攻略</title>
+<meta name="description" content="下一個連假還有幾天？台灣 2026–2027 連假倒數計時＋請假攻略，教你請最少的假、休最長的假！">
+<meta property="og:title" content="2026–2027 台灣連假倒數 🏝️ 請假攻略">
+<meta property="og:description" content="下一個連假還有幾天？請最少的假、休最長的假！（資料涵蓋 2026–2027）">
+<style>
+  :root {
+    --bg: #0f1220;
+    --card: #1a1f35;
+    --card2: #222848;
+    --text: #eef0fa;
+    --muted: #9aa3c7;
+    --accent: #ffd166;
+    --accent2: #4ecdc4;
+    --pink: #ff6b81;
+    --line: #2e3560;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    background-image: radial-gradient(ellipse 80% 50% at 50% -10%, #2a3160 0%, transparent 60%);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 24px 16px 60px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 28px; }
+  h1 { font-size: 1.7rem; letter-spacing: 1px; }
+  header p { color: var(--muted); margin-top: 6px; font-size: .92rem; }
+
+  /* 倒數主卡 */
+  .hero {
+    background: linear-gradient(135deg, var(--card) 0%, var(--card2) 100%);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px 20px;
+    text-align: center;
+    margin-bottom: 26px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.35);
+  }
+  .hero .label { color: var(--accent2); font-size: .9rem; letter-spacing: 3px; }
+  .hero .name { font-size: 1.9rem; font-weight: 800; margin: 8px 0 2px; color: var(--accent); }
+  .hero .range { color: var(--muted); font-size: .95rem; margin-bottom: 18px; }
+  .countdown { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .unit {
+    background: rgba(0,0,0,.3);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px 0;
+    width: 84px;
+  }
+  .unit b { display: block; font-size: 2rem; font-variant-numeric: tabular-nums; }
+  .unit span { font-size: .78rem; color: var(--muted); }
+  .hero .today-msg { margin-top: 14px; font-size: 1.1rem; color: var(--pink); font-weight: 700; }
+
+  /* 連假卡片 */
+  h2 { font-size: 1.15rem; margin: 26px 0 12px; display: flex; align-items: center; gap: 8px; }
+  h2 small { color: var(--muted); font-weight: 400; font-size: .8rem; }
+  .holiday {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    transition: border-color .2s;
+  }
+  .holiday:hover { border-color: var(--accent2); }
+  .holiday .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .holiday .hname { font-size: 1.08rem; font-weight: 700; }
+  .holiday .days-left { color: var(--accent2); font-size: .88rem; white-space: nowrap; }
+  .holiday .hrange { color: var(--muted); font-size: .88rem; margin-top: 4px; }
+  .badge {
+    display: inline-block; font-size: .75rem; padding: 2px 10px; border-radius: 999px;
+    margin-left: 8px; vertical-align: 2px; font-weight: 600;
+  }
+  .badge.len { background: rgba(78,205,196,.15); color: var(--accent2); }
+  .badge.single { background: rgba(255,107,129,.15); color: var(--pink); }
+
+  details { margin-top: 10px; }
+  summary {
+    cursor: pointer; color: var(--accent); font-size: .9rem; font-weight: 600;
+    list-style: none; user-select: none;
+  }
+  summary::before { content: "✨ "; }
+  summary::-webkit-details-marker { display: none; }
+  .hack {
+    margin-top: 10px; background: rgba(0,0,0,.25); border-radius: 12px;
+    padding: 12px 14px; font-size: .88rem; line-height: 1.7;
+  }
+  .hack + .hack { margin-top: 8px; }
+  .hack .cp { color: var(--accent); font-weight: 700; }
+  .hack .req { color: var(--pink); }
+  .past { opacity: .45; }
+
+  footer { text-align: center; margin-top: 40px; color: var(--muted); font-size: .78rem; line-height: 1.8; }
+  footer a { color: var(--accent2); }
+
+  .share-btn {
+    margin-top: 16px; display: inline-block; background: var(--accent); color: #1a1500;
+    border: none; border-radius: 999px; padding: 10px 22px; font-size: .95rem;
+    font-weight: 700; cursor: pointer; font-family: inherit;
+  }
+  .share-btn:active { transform: scale(.97); }
+  @media (max-width: 480px) {
+    .unit { width: 22%; min-width: 70px; }
+    .unit b { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🏝️ 2026–2027 台灣連假倒數</h1>
+    <p>下一個連假還有多久？請最少的假，休最長的假。<br>資料涵蓋 2026 下半年～2027 全年。</p>
+  </header>
+
+  <div class="hero" id="hero"></div>
+
+  <h2>📅 之後的假期 <small>（依人事行政總處 115／116 年辦公日曆表）</small></h2>
+  <div id="list"></div>
+
+  <footer>
+    本站資料僅涵蓋 2026 及 2027 年，之後年份請等更新<br>
+    資料來源：行政院人事行政總處 115 年（2026）／116 年（2027）政府行政機關辦公日曆表<br>
+    2025 年起「只補假、不補班」，以上皆無補班日 🎉<br>
+    請假攻略以一般週休二日工作者為準，實際請假規定依各公司為主。
+  </footer>
+</div>
+
+<script>
+// ===== 假期資料（放假起訖含例假日與補假）=====
+// hacks: 請假攻略 [請假日說明, 請假天數, 總連休天數, 連休起訖]
+const HOLIDAYS = [
+  {
+    name: "中秋節＋教師節連假", emoji: "🌕",
+    start: "2026-09-25", end: "2026-09-28", len: 4,
+    note: "中秋(9/25五)＋週末＋教師節(9/28一)，直接連四天",
+    hacks: [
+      ["請 9/21(一)～9/24(四)", 4, 10, "9/19(六)～9/28(一)"],
+      ["請 9/29(二)～10/2(五)", 4, 10, "9/25(五)～10/4(日)"]
+    ]
+  },
+  {
+    name: "國慶日連假", emoji: "🎆",
+    start: "2026-10-09", end: "2026-10-11", len: 3,
+    note: "國慶日(10/10)逢週六，10/9(五)補假",
+    hacks: [
+      ["請 10/5(一)～10/8(四)", 4, 9, "10/3(六)～10/11(日)"]
+    ]
+  },
+  {
+    name: "光復節連假", emoji: "🕊️",
+    start: "2026-10-24", end: "2026-10-26", len: 3,
+    note: "光復節(10/25)逢週日，10/26(一)補假",
+    hacks: [
+      ["請 10/27(二)～10/30(五)", 4, 9, "10/24(六)～11/1(日)"]
+    ]
+  },
+  {
+    name: "行憲紀念日連假", emoji: "🎄",
+    start: "2026-12-25", end: "2026-12-27", len: 3,
+    note: "12/25(五) 剛好是聖誕節，直接聖誕連假",
+    hacks: [
+      ["請 12/21(一)～12/24(四)", 4, 9, "12/19(六)～12/27(日)"],
+      ["請 12/28(一)～12/31(四)", 4, 10, "12/25(五)～2027/1/3(日)，一路休過跨年 🎉"]
+    ]
+  },
+  {
+    name: "2027 元旦連假", emoji: "🎉",
+    start: "2027-01-01", end: "2027-01-03", len: 3,
+    note: "元旦(1/1)逢週五，自然連三天",
+    hacks: [
+      ["請 2026/12/28(一)～12/31(四)", 4, 10, "12/25(五)～1/3(日)，接行憲紀念日連假"]
+    ]
+  },
+  {
+    name: "春節假期", emoji: "🧧",
+    start: "2027-02-04", end: "2027-02-10", len: 7,
+    note: "小年夜(2/4)～初五補假(2/10)，共 7 天",
+    hacks: [
+      ["請 2/11(四)～2/12(五)", 2, 11, "2/4(四)～2/14(日)，請 2 天現賺 11 天"]
+    ]
+  },
+  {
+    name: "和平紀念日連假", emoji: "🕯️",
+    start: "2027-02-27", end: "2027-03-01", len: 3,
+    note: "228 逢週日，3/1(一)補假",
+    hacks: [
+      ["請 3/2(二)～3/5(五)", 4, 9, "2/27(六)～3/7(日)"]
+    ]
+  },
+  {
+    name: "兒童節＋清明節連假", emoji: "🌸",
+    start: "2027-04-03", end: "2027-04-06", len: 4,
+    note: "兒童節(4/4日)逢週日，4/6(二)補假",
+    hacks: [
+      ["請 4/7(三)～4/9(五)", 3, 9, "4/3(六)～4/11(日)"]
+    ]
+  },
+  {
+    name: "勞動節連假", emoji: "🛠️",
+    start: "2027-04-30", end: "2027-05-02", len: 3,
+    note: "勞動節(5/1)逢週六，4/30(五)補假",
+    hacks: [
+      ["請 4/26(一)～4/29(四)", 4, 9, "4/24(六)～5/2(日)"]
+    ]
+  },
+  {
+    name: "端午節", emoji: "🐉",
+    start: "2027-06-09", end: "2027-06-09", len: 1,
+    single: true,
+    note: "端午(6/9)卡在週三，沒有連假 😭",
+    hacks: [
+      ["請 6/7(一)、6/8(二)、6/10(四)、6/11(五)", 4, 9, "6/5(六)～6/13(日)，自己組連假"]
+    ]
+  },
+  {
+    name: "中秋節", emoji: "🌕",
+    start: "2027-09-15", end: "2027-09-15", len: 1,
+    single: true,
+    note: "中秋(9/15)也卡週三，沒有連假 😭",
+    hacks: [
+      ["請 9/13(一)、9/14(二)、9/16(四)、9/17(五)", 4, 9, "9/11(六)～9/19(日)"]
+    ]
+  },
+  {
+    name: "教師節", emoji: "📚",
+    start: "2027-09-28", end: "2027-09-28", len: 1,
+    single: true,
+    note: "教師節(9/28)是週二",
+    hacks: [
+      ["請 9/27(一)", 1, 4, "9/25(六)～9/28(二)，請 1 天休 4 天"],
+      ["請 9/27(一)＋9/29(三)～10/1(五)", 4, 9, "9/25(六)～10/3(日)"]
+    ]
+  },
+  {
+    name: "國慶日連假", emoji: "🎆",
+    start: "2027-10-09", end: "2027-10-11", len: 3,
+    note: "國慶日(10/10)逢週日，10/11(一)補假",
+    hacks: [
+      ["請 10/12(二)～10/15(五)", 4, 9, "10/9(六)～10/17(日)"]
+    ]
+  },
+  {
+    name: "光復節連假", emoji: "🕊️",
+    start: "2027-10-23", end: "2027-10-25", len: 3,
+    note: "光復節(10/25)是週一，自然連三天",
+    hacks: [
+      ["請 10/26(二)～10/29(五)", 4, 9, "10/23(六)～10/31(日)"]
+    ]
+  },
+  {
+    name: "行憲紀念日連假", emoji: "🎄",
+    start: "2027-12-24", end: "2027-12-26", len: 3,
+    note: "12/25 逢週六，12/24(五)補假，又是聖誕連假",
+    hacks: [
+      ["請 12/20(一)～12/23(四)", 4, 9, "12/18(六)～12/26(日)"],
+      ["請 12/27(一)～12/30(四)", 4, 10, "12/24(五)～2028/1/2(日)，休過跨年 🎉"]
+    ]
+  }
+];
+
+const WEEK = ["日","一","二","三","四","五","六"];
+const d = s => new Date(s + "T00:00:00+08:00");
+const fmt = s => {
+  const t = d(s);
+  return `${t.getMonth()+1}/${t.getDate()}(${WEEK[t.getDay()]})`;
+};
+const dayMs = 86400000;
+
+function todayTPEString() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date()); // YYYY-MM-DD
+}
+
+function render() {
+  const today = todayTPEString();
+  const upcoming = HOLIDAYS.filter(h => h.end >= today);
+  const next = upcoming.find(h => h.start >= today) || upcoming[0];
+
+  // ---- 主倒數卡 ----
+  const hero = document.getElementById("hero");
+  if (!next) {
+    hero.innerHTML = `<div class="name">假期資料已全部過期 😅</div><div class="range">快去催工程師更新 2028 行事曆</div>`;
+  } else {
+    const ongoing = next.start <= today && next.end >= today;
+    hero.innerHTML = `
+      <div class="label">下 一 個 假 期</div>
+      <div class="name">${next.emoji} ${next.name}</div>
+      <div class="range">${fmt(next.start)} ～ ${fmt(next.end)}・放 ${next.len} 天</div>
+      ${ongoing
+        ? `<div class="today-msg">🎊 就是現在！正在放假中，手機關一關好好玩！</div>`
+        : `<div class="countdown">
+            <div class="unit"><b id="cd-d">--</b><span>天</span></div>
+            <div class="unit"><b id="cd-h">--</b><span>時</span></div>
+            <div class="unit"><b id="cd-m">--</b><span>分</span></div>
+            <div class="unit"><b id="cd-s">--</b><span>秒</span></div>
+          </div>`}
+      <button class="share-btn" id="share">分享到 Threads 🧵</button>
+    `;
+    if (!ongoing) {
+      const target = d(next.start);
+      const tick = () => {
+        let diff = target - new Date();
+        if (diff < 0) diff = 0;
+        const dd = Math.floor(diff / dayMs);
+        const hh = Math.floor(diff % dayMs / 3600000);
+        const mm = Math.floor(diff % 3600000 / 60000);
+        const ss = Math.floor(diff % 60000 / 1000);
+        document.getElementById("cd-d").textContent = dd;
+        document.getElementById("cd-h").textContent = String(hh).padStart(2,"0");
+        document.getElementById("cd-m").textContent = String(mm).padStart(2,"0");
+        document.getElementById("cd-s").textContent = String(ss).padStart(2,"0");
+      };
+      tick();
+      setInterval(tick, 1000);
+    }
+    document.getElementById("share").onclick = () => {
+      const days = Math.max(0, Math.ceil((d(next.start) - new Date()) / dayMs));
+      const text = next.start <= today
+        ? `我正在放${next.name}！🎉`
+        : `距離${next.name}（${fmt(next.start)}）還有 ${days} 天⋯⋯撐住！🏝️`;
+      window.open(`https://www.threads.net/intent/post?text=${encodeURIComponent(text + "\n" + location.href)}`, "_blank");
+    };
+  }
+
+  // ---- 假期列表 ----
+  const list = document.getElementById("list");
+  list.innerHTML = upcoming.map(h => {
+    const days = Math.ceil((d(h.start) - d(today)) / dayMs);
+    const status = h.start <= today && h.end >= today
+      ? `<span style="color:var(--pink)">放假中 🎉</span>`
+      : `還有 ${days} 天`;
+    return `
+    <div class="holiday">
+      <div class="top">
+        <div class="hname">${h.emoji} ${h.name}
+          <span class="badge ${h.single ? "single" : "len"}">${h.single ? "沒連假" : "放 " + h.len + " 天"}</span>
+        </div>
+        <div class="days-left">${status}</div>
+      </div>
+      <div class="hrange">${fmt(h.start)} ～ ${fmt(h.end)}・${h.note}</div>
+      <details>
+        <summary>請假攻略</summary>
+        ${h.hacks.map(([req, n, total, range]) => `
+          <div class="hack">
+            <span class="req">${req}</span> → 連休 <span class="cp">${total} 天</span>（${range}）
+            <br>CP 值：請 ${n} 天換 ${total} 天，1 天假換 ${(total/n).toFixed(1)} 天 🔥
+          </div>`).join("")}
+      </details>
+    </div>`;
+  }).join("");
+}
+
+render();
+</script>
+</body>
+</html>
